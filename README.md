@@ -79,7 +79,7 @@ A data project focused on **Corinthians statistics and information**, exploring 
 
 **Focus:** `Data` `Analysis` `Statistics`
 
-[View Projects →](https://github.com/lluavit?tab=repositories)
+[View Projects →](https://github.com/lluavit/Corinthians-analytics)
 
 </td>
 </tr>
